@@ -1,10 +1,10 @@
 {
   "https://pkg.devkitpro.org/packages/dkp-libs.db": {
     "ok": true,
-    "size": 217622,
-    "etag": "\"35216-65f3cc648308f\"",
-    "lastModified": "Sun, 01 Nov 2026 20:21:29 GMT",
-    "updatedAt": "2026-11-03T11:45:05.134Z"
+    "size": 217644,
+    "etag": "\"3522c-661e5a5d5c836\"",
+    "lastModified": "Sat, 05 Dec 2026 16:40:17 GMT",
+    "updatedAt": "2026-12-08T15:17:54.453Z"
   },
   "https://pkg.devkitpro.org/packages/dkp-libs.db.sig": {
     "ok": true,
@@ -15,10 +15,10 @@
   },
   "https://pkg.devkitpro.org/packages/dkp-libs.files": {
     "ok": true,
-    "size": 296107,
-    "etag": "\"484ab-65f3cc6484fd0\"",
-    "lastModified": "Sun, 01 Nov 2026 20:21:29 GMT",
-    "updatedAt": "2026-11-03T11:45:06.738Z"
+    "size": 296332,
+    "etag": "\"4858c-661e5a5d5c836\"",
+    "lastModified": "Sat, 05 Dec 2026 16:40:17 GMT",
+    "updatedAt": "2026-12-08T15:17:57.098Z"
   },
   "https://pkg.devkitpro.org/packages/dkp-libs.files.sig": {
     "ok": true,
@@ -29,10 +29,10 @@
   },
   "https://pkg.devkitpro.org/packages/dkp-libs.db.tar.gz": {
     "ok": true,
-    "size": 217622,
-    "etag": "\"35216-65f3cc648308f\"",
-    "lastModified": "Sun, 01 Nov 2026 20:21:29 GMT",
-    "updatedAt": "2026-11-03T11:45:07.784Z"
+    "size": 217644,
+    "etag": "\"3522c-661e5a5d5c836\"",
+    "lastModified": "Sat, 05 Dec 2026 16:40:17 GMT",
+    "updatedAt": "2026-12-08T15:17:58.096Z"
   },
   "https://pkg.devkitpro.org/packages/linux/x86_64/dkp-linux.db": {
     "ok": true,
