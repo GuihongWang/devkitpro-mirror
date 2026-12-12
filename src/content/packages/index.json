@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T15:17:54.453Z",
+  "scraped_at": "2026-12-12T19:24:37.597Z",
   "total_files": 310,
   "unique_packages": 310,
   "repos": [
@@ -1902,7 +1902,7 @@
         "any"
       ],
       "versions": {
-        "any": "1.5.2-1"
+        "any": "1.6.0-2"
       }
     },
     {
