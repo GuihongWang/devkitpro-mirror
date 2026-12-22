@@ -3,7 +3,7 @@
   "modules": {
     "wiki": {
       "frequency": "weekly",
-      "lastCheckedAt": "2026-12-21T08:39:45.014Z",
+      "lastCheckedAt": "2026-12-22T08:40:15.756Z",
       "lastScrapedAt": "2026-08-30T03:32:35.600Z",
       "lastChangedAt": "2026-08-30T03:32:35.600Z",
       "consecutiveUnchangedWeeks": 0,
@@ -13,7 +13,7 @@
     },
     "forum": {
       "frequency": "weekly",
-      "lastCheckedAt": "2026-12-21T08:39:45.015Z",
+      "lastCheckedAt": "2026-12-22T08:40:15.757Z",
       "lastScrapedAt": "2026-08-30T03:34:20.661Z",
       "lastChangedAt": "2026-08-30T03:34:20.661Z",
       "consecutiveUnchangedWeeks": 0,
@@ -23,7 +23,7 @@
     },
     "docs": {
       "frequency": "monthly",
-      "lastCheckedAt": "2026-12-21T08:39:45.015Z",
+      "lastCheckedAt": "2026-12-22T08:40:15.757Z",
       "lastScrapedAt": "2026-10-29T08:16:38.433Z",
       "lastChangedAt": "2026-08-30T03:35:48.981Z",
       "consecutiveUnchangedWeeks": 48,
@@ -33,10 +33,10 @@
     },
     "packages": {
       "frequency": "weekly",
-      "lastCheckedAt": "2026-12-21T08:39:45.015Z",
+      "lastCheckedAt": "2026-12-22T08:40:15.757Z",
       "lastScrapedAt": "2026-12-13T15:47:17.982Z",
       "lastChangedAt": "2026-12-13T15:47:17.982Z",
-      "consecutiveUnchangedWeeks": 1,
+      "consecutiveUnchangedWeeks": 2,
       "consecutiveCheckFailures": 0,
       "lastCheckHash": null,
       "lastCheckResult": "unchanged"
